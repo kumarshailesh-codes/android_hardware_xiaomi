@@ -383,4 +383,5 @@
             <instance>default</instance>
         </interface>
     </hal>
+    <kernel version="4.19.0" />
 </compatibility-matrix>
